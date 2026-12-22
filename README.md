@@ -30,3 +30,11 @@ pnpm dev
 ## Cloning / Forking
 
 Please remove all of my personal information (projects, images, etc.) before deploying your own version of this site.
+
+## License
+
+Copyright (C) 2025-2026 Francesco Bianchi
+
+Released under the [GNU Affero General Public License v3.0](LICENSE) or (at your option) any later version. If you distribute this site's code, or run a modified version of it on a public website, you must make the corresponding source code available under the same license.
+
+This site is based on work by Andreas Thomas, originally released under the MIT License: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
